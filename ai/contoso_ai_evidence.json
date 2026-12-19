@@ -1,0 +1,430 @@
+{
+    "project": "AI-Enhanced Business Performance Intelligence",
+    "dataset_information": {
+        "source": "SQLBI Contoso Retail V2",
+        "data_type": "Synthetic retail data",
+        "currency": "USD",
+        "sales_line_items": 223974,
+        "historical_orders": 93470,
+        "start_date": "2016-05-18",
+        "end_date": "2025-12-31",
+        "reporting_year": 2025,
+        "comparison_year": 2024
+    },
+    "executive_kpis": {
+        "2024": {
+            "RevenueUSD": 31639690.92,
+            "GrossProfitUSD": 17697146.84,
+            "GrossMarginPct": 55.93,
+            "TotalOrders": 15899,
+            "TotalCustomers": 14051,
+            "TotalUnitsSold": 120004,
+            "AverageOrderValue": 1990.04,
+            "RevenuePerCustomer": 2251.78,
+            "RepeatCustomers": 1693,
+            "RepeatCustomerRatePct": 12.05,
+            "TotalDiscountsUSD": 1991757.54,
+            "WeightedDiscountRatePct": 5.92
+        },
+        "2025": {
+            "RevenueUSD": 29277489.59,
+            "GrossProfitUSD": 16389172.36,
+            "GrossMarginPct": 55.98,
+            "TotalOrders": 15709,
+            "TotalCustomers": 13834,
+            "TotalUnitsSold": 118053,
+            "AverageOrderValue": 1863.74,
+            "RevenuePerCustomer": 2116.34,
+            "RepeatCustomers": 1684,
+            "RepeatCustomerRatePct": 12.17,
+            "TotalDiscountsUSD": 1833216.58,
+            "WeightedDiscountRatePct": 5.89
+        }
+    },
+    "revenue_drivers": [
+        {
+            "RevenueDriver": "Order volume impact",
+            "ImpactUSD": -378108.14,
+            "ContributionPct": 16.01
+        },
+        {
+            "RevenueDriver": "Average order value impact",
+            "ImpactUSD": -1984093.2,
+            "ContributionPct": 83.99
+        },
+        {
+            "RevenueDriver": "Total revenue change",
+            "ImpactUSD": -2362201.34,
+            "ContributionPct": 100.0
+        }
+    ],
+    "product_performance": [
+        {
+            "CategoryName": "TV and Video",
+            "Revenue2024": 4103984.31,
+            "Revenue2025": 2651484.46,
+            "RevenueVarianceUSD": -1452499.85,
+            "GrowthPct": -35.39
+        },
+        {
+            "CategoryName": "Computers",
+            "Revenue2024": 11395492.46,
+            "Revenue2025": 10431630.03,
+            "RevenueVarianceUSD": -963862.43,
+            "GrowthPct": -8.46
+        },
+        {
+            "CategoryName": "Home Appliances",
+            "Revenue2024": 5392252.38,
+            "Revenue2025": 4773463.66,
+            "RevenueVarianceUSD": -618788.72,
+            "GrowthPct": -11.48
+        },
+        {
+            "CategoryName": "Cell phones",
+            "Revenue2024": 5858273.4,
+            "Revenue2025": 5720855.36,
+            "RevenueVarianceUSD": -137418.05,
+            "GrowthPct": -2.35
+        },
+        {
+            "CategoryName": "Games and Toys",
+            "Revenue2024": 266519.62,
+            "Revenue2025": 316523.09,
+            "RevenueVarianceUSD": 50003.47,
+            "GrowthPct": 18.76
+        },
+        {
+            "CategoryName": "Music, Movies and Audio Books",
+            "Revenue2024": 2174954.2,
+            "Revenue2025": 2248188.76,
+            "RevenueVarianceUSD": 73234.56,
+            "GrowthPct": 3.37
+        },
+        {
+            "CategoryName": "Audio",
+            "Revenue2024": 690727.88,
+            "Revenue2025": 855034.77,
+            "RevenueVarianceUSD": 164306.89,
+            "GrowthPct": 23.79
+        },
+        {
+            "CategoryName": "Cameras and camcorders",
+            "Revenue2024": 1757486.67,
+            "Revenue2025": 2280309.46,
+            "RevenueVarianceUSD": 522822.79,
+            "GrowthPct": 29.75
+        }
+    ],
+    "geographic_performance": [
+        {
+            "Country": "United States",
+            "Revenue2024": 15517267.62,
+            "Revenue2025": 12176250.37,
+            "RevenueVarianceUSD": -3341017.25,
+            "GrowthPct": -21.53
+        },
+        {
+            "Country": "United Kingdom",
+            "Revenue2024": 2719342.39,
+            "Revenue2025": 2380988.15,
+            "RevenueVarianceUSD": -338354.24,
+            "GrowthPct": -12.44
+        },
+        {
+            "Country": "France",
+            "Revenue2024": 1240001.03,
+            "Revenue2025": 1145265.68,
+            "RevenueVarianceUSD": -94735.35,
+            "GrowthPct": -7.64
+        },
+        {
+            "Country": "Italy",
+            "Revenue2024": 696662.02,
+            "Revenue2025": 751160.55,
+            "RevenueVarianceUSD": 54498.53,
+            "GrowthPct": 7.82
+        },
+        {
+            "Country": "Australia",
+            "Revenue2024": 2205593.99,
+            "Revenue2025": 2350920.37,
+            "RevenueVarianceUSD": 145326.38,
+            "GrowthPct": 6.59
+        },
+        {
+            "Country": "Canada",
+            "Revenue2024": 3686333.97,
+            "Revenue2025": 3921883.09,
+            "RevenueVarianceUSD": 235549.12,
+            "GrowthPct": 6.39
+        },
+        {
+            "Country": "Netherlands",
+            "Revenue2024": 1605182.72,
+            "Revenue2025": 1864389.76,
+            "RevenueVarianceUSD": 259207.04,
+            "GrowthPct": 16.15
+        },
+        {
+            "Country": "Germany",
+            "Revenue2024": 3969307.19,
+            "Revenue2025": 4686631.62,
+            "RevenueVarianceUSD": 717324.42,
+            "GrowthPct": 18.07
+        }
+    ],
+    "customer_performance": [
+        {
+            "Country": "Germany",
+            "RevenueUSD": 4686631.62,
+            "GrossProfitUSD": 2631380.86,
+            "GrossMarginPct": 56.15,
+            "TotalOrders": 2442,
+            "TotalCustomers": 2049,
+            "TotalUnitsSold": 18585,
+            "AverageOrderValue": 1919.18,
+            "RevenuePerCustomer": 2287.28,
+            "RepeatCustomers": 345,
+            "RepeatCustomerRatePct": 16.84,
+            "TotalDiscountsUSD": 293573.95,
+            "WeightedDiscountRatePct": 5.89
+        },
+        {
+            "Country": "Netherlands",
+            "RevenueUSD": 1864389.76,
+            "GrossProfitUSD": 1040185.9,
+            "GrossMarginPct": 55.79,
+            "TotalOrders": 1049,
+            "TotalCustomers": 885,
+            "TotalUnitsSold": 8039,
+            "AverageOrderValue": 1777.3,
+            "RevenuePerCustomer": 2106.66,
+            "RepeatCustomers": 144,
+            "RepeatCustomerRatePct": 16.27,
+            "TotalDiscountsUSD": 116752.86,
+            "WeightedDiscountRatePct": 5.89
+        },
+        {
+            "Country": "Canada",
+            "RevenueUSD": 3921883.09,
+            "GrossProfitUSD": 2196761.12,
+            "GrossMarginPct": 56.01,
+            "TotalOrders": 2105,
+            "TotalCustomers": 1780,
+            "TotalUnitsSold": 16221,
+            "AverageOrderValue": 1863.13,
+            "RevenuePerCustomer": 2203.31,
+            "RepeatCustomers": 286,
+            "RepeatCustomerRatePct": 16.07,
+            "TotalDiscountsUSD": 247994.82,
+            "WeightedDiscountRatePct": 5.95
+        },
+        {
+            "Country": "France",
+            "RevenueUSD": 1145265.68,
+            "GrossProfitUSD": 643128.57,
+            "GrossMarginPct": 56.16,
+            "TotalOrders": 616,
+            "TotalCustomers": 549,
+            "TotalUnitsSold": 4732,
+            "AverageOrderValue": 1859.2,
+            "RevenuePerCustomer": 2086.09,
+            "RepeatCustomers": 61,
+            "RepeatCustomerRatePct": 11.11,
+            "TotalDiscountsUSD": 71696.15,
+            "WeightedDiscountRatePct": 5.89
+        },
+        {
+            "Country": "United States",
+            "RevenueUSD": 12176250.37,
+            "GrossProfitUSD": 6817301.33,
+            "GrossMarginPct": 55.99,
+            "TotalOrders": 6535,
+            "TotalCustomers": 5843,
+            "TotalUnitsSold": 48593,
+            "AverageOrderValue": 1863.24,
+            "RevenuePerCustomer": 2083.9,
+            "RepeatCustomers": 628,
+            "RepeatCustomerRatePct": 10.75,
+            "TotalDiscountsUSD": 750260.25,
+            "WeightedDiscountRatePct": 5.8
+        },
+        {
+            "Country": "Australia",
+            "RevenueUSD": 2350920.37,
+            "GrossProfitUSD": 1309168.3,
+            "GrossMarginPct": 55.69,
+            "TotalOrders": 1280,
+            "TotalCustomers": 1167,
+            "TotalUnitsSold": 9680,
+            "AverageOrderValue": 1836.66,
+            "RevenuePerCustomer": 2014.5,
+            "RepeatCustomers": 104,
+            "RepeatCustomerRatePct": 8.91,
+            "TotalDiscountsUSD": 152244.93,
+            "WeightedDiscountRatePct": 6.08
+        },
+        {
+            "Country": "Italy",
+            "RevenueUSD": 751160.55,
+            "GrossProfitUSD": 429000.95,
+            "GrossMarginPct": 57.11,
+            "TotalOrders": 404,
+            "TotalCustomers": 373,
+            "TotalUnitsSold": 2769,
+            "AverageOrderValue": 1859.31,
+            "RevenuePerCustomer": 2013.84,
+            "RepeatCustomers": 29,
+            "RepeatCustomerRatePct": 7.77,
+            "TotalDiscountsUSD": 41301.69,
+            "WeightedDiscountRatePct": 5.21
+        },
+        {
+            "Country": "United Kingdom",
+            "RevenueUSD": 2380988.15,
+            "GrossProfitUSD": 1322245.33,
+            "GrossMarginPct": 55.53,
+            "TotalOrders": 1278,
+            "TotalCustomers": 1188,
+            "TotalUnitsSold": 9434,
+            "AverageOrderValue": 1863.06,
+            "RevenuePerCustomer": 2004.2,
+            "RepeatCustomers": 87,
+            "RepeatCustomerRatePct": 7.32,
+            "TotalDiscountsUSD": 159391.92,
+            "WeightedDiscountRatePct": 6.27
+        }
+    ],
+    "customer_segments": [
+        {
+            "LifetimeSegment": "Repeat Customer",
+            "Customers": 8744,
+            "Orders": 10244,
+            "RevenueUSD": 18824980.1,
+            "GrossProfitUSD": 10513449.1,
+            "RevenueSharePct": 64.3
+        },
+        {
+            "LifetimeSegment": "One-time Customer",
+            "Customers": 4326,
+            "Orders": 4326,
+            "RevenueUSD": 8317889.98,
+            "GrossProfitUSD": 4687182.45,
+            "RevenueSharePct": 28.41
+        },
+        {
+            "LifetimeSegment": "Frequent Customer",
+            "Customers": 764,
+            "Orders": 1139,
+            "RevenueUSD": 2134619.5,
+            "GrossProfitUSD": 1188540.8,
+            "RevenueSharePct": 7.29
+        }
+    ],
+    "channel_performance": [
+        {
+            "Year": 2024,
+            "SalesChannel": "Online",
+            "RevenueUSD": 19581449.09,
+            "GrossProfitUSD": 10975078.8,
+            "GrossMarginPct": 56.05,
+            "TotalOrders": 9656,
+            "TotalCustomers": 8972,
+            "TotalUnitsSold": 72840,
+            "AverageOrderValue": 2027.9,
+            "RevenuePerCustomer": 2182.51,
+            "RepeatCustomers": 655,
+            "RepeatCustomerRatePct": 7.3,
+            "TotalDiscountsUSD": 1228903.92,
+            "WeightedDiscountRatePct": 5.91
+        },
+        {
+            "Year": 2024,
+            "SalesChannel": "Physical Store",
+            "RevenueUSD": 12058241.83,
+            "GrossProfitUSD": 6722068.04,
+            "GrossMarginPct": 55.75,
+            "TotalOrders": 6243,
+            "TotalCustomers": 5946,
+            "TotalUnitsSold": 47164,
+            "AverageOrderValue": 1931.48,
+            "RevenuePerCustomer": 2027.96,
+            "RepeatCustomers": 287,
+            "RepeatCustomerRatePct": 4.83,
+            "TotalDiscountsUSD": 762853.63,
+            "WeightedDiscountRatePct": 5.95
+        },
+        {
+            "Year": 2025,
+            "SalesChannel": "Online",
+            "RevenueUSD": 16062749.96,
+            "GrossProfitUSD": 8993225.88,
+            "GrossMarginPct": 55.99,
+            "TotalOrders": 8579,
+            "TotalCustomers": 7998,
+            "TotalUnitsSold": 64221,
+            "AverageOrderValue": 1872.33,
+            "RevenuePerCustomer": 2008.35,
+            "RepeatCustomers": 549,
+            "RepeatCustomerRatePct": 6.86,
+            "TotalDiscountsUSD": 1001149.15,
+            "WeightedDiscountRatePct": 5.87
+        },
+        {
+            "Year": 2025,
+            "SalesChannel": "Physical Store",
+            "RevenueUSD": 13214739.63,
+            "GrossProfitUSD": 7395946.48,
+            "GrossMarginPct": 55.97,
+            "TotalOrders": 7130,
+            "TotalCustomers": 6717,
+            "TotalUnitsSold": 53832,
+            "AverageOrderValue": 1853.4,
+            "RevenuePerCustomer": 1967.36,
+            "RepeatCustomers": 397,
+            "RepeatCustomerRatePct": 5.91,
+            "TotalDiscountsUSD": 832067.43,
+            "WeightedDiscountRatePct": 5.92
+        }
+    ],
+    "delivery_performance": [
+        {
+            "Period": "2024",
+            "OnlineOrders": 9656,
+            "MissingDeliveryDays": 0,
+            "AverageDeliveryDays": 2.84,
+            "MedianDeliveryDays": 3.0,
+            "OrdersOver5Days": 386,
+            "OrdersOver5DaysRatePct": 4.0
+        },
+        {
+            "Period": "2025",
+            "OnlineOrders": 8579,
+            "MissingDeliveryDays": 0,
+            "AverageDeliveryDays": 2.97,
+            "MedianDeliveryDays": 3.0,
+            "OrdersOver5Days": 432,
+            "OrdersOver5DaysRatePct": 5.04
+        },
+        {
+            "Period": "All Years",
+            "OnlineOrders": 38968,
+            "MissingDeliveryDays": 0,
+            "AverageDeliveryDays": 3.25,
+            "MedianDeliveryDays": 3.0,
+            "OrdersOver5Days": 3584,
+            "OrdersOver5DaysRatePct": 9.2
+        }
+    ],
+    "analytical_limitations": [
+        "The dataset represents synthetic retail transactions.",
+        "2016 is a partial reporting year.",
+        "All financial values are expressed in USD.",
+        "Lifetime customer segments use the full dataset.",
+        "Repeat customers have at least two distinct orders within the selected period and grouping.",
+        "Five days is an analytical delivery benchmark, not a contractual SLA.",
+        "Revenue decomposition is an accounting attribution, not proof of underlying causal factors.",
+        "Observed relationships do not establish causation."
+    ]
+}
